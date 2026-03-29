@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: antiquewhite;
+}
+.header {
+    background-color: white;
+    padding: 5px 2px;
+}
+
+.main {
+    display: flex;              /* sab ek line me aayega */
+    align-items: center; 
+         
+}
+
+.logo img {
+    width: 100px;               /* logo ka size */
+    height: auto;
+}
+
+p {
+    margin: 0 10px;
+    font-size: 20px;
+}
+
+h4 {
+    margin: 0;
+    font-weight: normal;
+}
+.three-bar{
+     font-size: 22px;
+   margin-left: auto;   
+
+}
+.main-image {
+    height: 500px;
+    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+
+/* container */
+.main-side {
+    display: flex;              /* ek line me laane ke liye */
+    gap: 10px;
+    background-color: white;
+    padding: 5px;
+    border-radius: 30px;
+    width: fit-content;         /* left side chipka rahe */
+}
+
+/* buttons */
+.side {
+    padding: 8px 20px;
+    border-radius: 30px;
+    background-color: lightgray;
+}
+
+/* active (Personal) */
+.active {
+    background-color: blue;
+    color: white;
+}
